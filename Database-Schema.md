@@ -31,23 +31,7 @@
 * index on `name, unique: true`
 * index on `address, unique: true`
 * index on `host_id`
-* `belongs_to :user`
-
-## `camp_sites`
-| column name       | data type | details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | bigint    | non null, primary key          |
-| `name`            | string    | not null, indexed, unique      |
-| `address`         | string    | not null, indexed, unique      |
-| `description`     | string    | not null                       |
-| `host_id`         | integer   | not null, indexed, foreign key |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-* `host_id` references `users`
-* index on `name, unique: true`
-* index on `address, unique: true`
-* index on `host_id`
-* `belongs_to :user`
+* `belongs_to :host`
 
 ## `reservations`
 | column name       | data type | details                        |
