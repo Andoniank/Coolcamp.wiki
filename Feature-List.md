@@ -16,11 +16,11 @@ CoolCamp is a HipCamp clone where users can explore and reserve different camp s
 * Users can reserve a campsite for certain days which doesn't already have a reservation 
 
 ### 5. Reviews
-** Users can leave reviews for campsites that they've previously reserved and attended
-** Users who are hosts can leave reviews for the users who reserved their sites
+* Users can leave reviews for campsites that they've previously reserved and attended
+* Users who are hosts can leave reviews for the users who reserved their sites
 
 ### 6. User profile
-** User profile includes a dashboard with profile picture and intro 
-** Includes separate tabs for past trips, saved locations to view at a later time, and reviews which are left on the user by hosts.
+* User profile includes a dashboard with profile picture and intro 
+* Includes separate tabs for past trips, saved locations to view at a later time, and reviews which are left on the user by hosts.
 
 ### 7. Production README
