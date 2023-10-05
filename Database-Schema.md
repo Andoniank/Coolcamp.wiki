@@ -34,9 +34,9 @@
 | `location`            | string    | not null, indexed, unique      |
 | `acres`               | integer   | not null                       |
 | `number_of_sub_sites` | integer   | not null                       |
-| `lodging`             | boolean   |                                |
-| `rv`                  | boolean   |                                |
-| `tents`               | boolean   |                                |
+| `lodging`             | boolean   | not null                       |
+| `rv`                  | boolean   | not null                       |
+| `tents`               | boolean   | not null                       |
 | `activities`          | text      | array: true                    |
 | `natural_features`    | text      | array: true                    |
 | `description`         | text      | not null                       |
