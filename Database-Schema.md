@@ -7,7 +7,7 @@
 | `email`           | string    | not null, indexed, unique |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
-| `zipcode          | string    | not null                  |
+| `zipcode`         | string    | not null                  |
 | `is_host`         | boolean   | not null, default: false  |
 | `phone_number`    | string    |                           |
 | `bio`             | string    |                           |
@@ -85,7 +85,7 @@
 | `updated_at`      | datetime  | not null                       |
 * `user_id` references `users`
 * `sub_campsite_id` references `sub_campsites`
-* index on `[:user_id, :sub_campsite_id]
+* index on `[:user_id, :sub_campsite_id]`
 * `belongs_to :user`
 * `belongs_to :sub_campsite`
 
@@ -101,7 +101,7 @@
 | `updated_at`      | datetime  | not null                       |
 * `user_id` references `users`
 * `sub_campsite_id` references `sub_campsites`
-* index on `[:user_id, :sub_campsite_id]
+* index on `[:user_id, :sub_campsite_id]`
 * `belongs_to :user`
 * `belongs_to :sub_campsite`
 
@@ -115,6 +115,6 @@
 | `updated_at`      | datetime  | not null                       |
 * `user_id` references `users`
 * `campsite_id` references `campsites`
-* index on `[:user_id, :campsite_id]
+* index on `[:user_id, :campsite_id]`
 * `belongs_to :user`
 * `belongs_to :campsite`
