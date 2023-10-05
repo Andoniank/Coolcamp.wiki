@@ -8,19 +8,34 @@ CoolCamp is a HipCamp clone where users can explore and reserve different camp s
 * Users can use a demo login to try out the site without creating an account
 * Users can't use certain features without logging in (reserve a site and leave a review)
 
-### 3. Search Campsites
-* Users can search for campsites based on location , dates and guest count
+### 3. Campsites
+* Guests and users can see details of the campsites and sub-campsites(number of subsites, acres, cheapest price)
+* All campsites displayed will also be displayed on a Google Map
 * An interactive map will appear based on your location selection. this will display nearby sites which are available.
+* Once a user/guest clicks on a campsite it will display their show page, which includes a list of potential sub-campsites to reserve from
+* The user/guest can then click a sub-campsite to see the sub-campsites show page which includes amenities and price
 
 ### 4. Reservations
-* Users can reserve a campsite for certain days which doesn't already have a reservation 
+* Users who are logged in can reserve a campsite for certain days  
+* Campsites can only be booked on days that don't already have a reservation
+* Users who are logged in can see a list of their reservations
+* Users who are logged in can remove or edit reservations
 
 ### 5. Reviews
 * Users can leave reviews for campsites that they've previously reserved and attended
-* Users who are hosts can leave reviews for the users who reserved their sites
+* Users can recommend or not recommend a campsite in their review (displayed with a thumbs up or thumbs down)
+* Users can edit or remove previous reviews which they've left
+* Reviews for all sub-campsites will be displayed in the campsites show page
+* Reviews for a particular sub-campsite will be displayed in that sub-campsite show page
 
 ### 6. User profile
-* User profile includes a dashboard with profile picture and intro 
-* Includes separate tabs for past trips, saved locations to view at a later time, and reviews which are left on the user by hosts.
+* User profile includes a dashboard with profile picture and bio 
+* Includes separate tabs for trips and favorites to view at a later time
+* User can freely edit profile bio, edit and remove trips or edit and remove favorites
 
-### 7. Production README
+### 7. Search
+* Guests and users can search for campsites based on name, location, dates and guest count
+* Search results will display relevant campsites within a certain range
+* Search results can be filtered by relevant fields (Rvs, Lodgings, Campsites)
+
+### 8. Production README
