@@ -1,4 +1,4 @@
 * `/campsites`
- * `CampsiteIndex`
+  * `CampsiteIndex`
 * `/`
- * `Splash`
+  * `Splash`
