@@ -8,3 +8,4 @@ CoolCamp is a HipCamp clone where users can explore and reserve different camp s
 * [Schema](https://github.com/Andoniank/fullstack_project/wiki/Database-Schema)
 * [Backend Routes](https://github.com/Andoniank/Coolcamp/wiki/Backend-Routes)
 * [Sample State](https://github.com/Andoniank/Coolcamp/wiki/Sample-State)
+* [Frontend Routes and Components](https://github.com/Andoniank/Coolcamp/wiki/Frontend-Routes-and-Components)
