@@ -6,9 +6,12 @@
   * `EditReviewForm`
 * `/campsites/:campsiteId/:sub_campsiteId`
   * `SubCampsiteShowPage`
+  * `ReviewIndex`
+  * `ReviewIndexItem`
 * `/campsites/:campsiteId`
   * `CampsiteShowPage`
 * `/campsites`
   * `CampsiteIndex`
+  * `CampsiteIndexItem`
 * `/`
   * `Splash`
