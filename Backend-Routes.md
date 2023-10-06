@@ -25,7 +25,6 @@
 * `PATCH /api/reservations/:id` - edit a reservation
 
 ### Reviews
-* `GET /api/reviews` - returns all campsites' review information
 * `GET /api/reviews/:id` - returns information on a particular review
 * `POST /api/reviews` - create a review
 * `DELETE /api/reviews/:id` - delete a review
