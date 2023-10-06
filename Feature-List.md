@@ -9,11 +9,10 @@ CoolCamp is a HipCamp clone where users can explore and reserve different camp s
 * Users can't use certain features without logging in (reserve a site and leave a review)
 
 ### 3. Campsites (10/12/2023, 4 days)
-* Guests and users can see details of the campsites and sub-campsites(number of subsites, acres, cheapest price)
+* Guests and users can see details of the campsites which they search for.
 * All campsites displayed will also be displayed on a Google Map
 * An interactive map will appear based on your location selection. this will display nearby sites which are available.
-* Once a user/guest clicks on a campsite it will display their show page, which includes a list of potential sub-campsites to reserve from
-* The user/guest can then click a sub-campsite to see the sub-campsites show page which includes amenities and price
+* Once a user/guest clicks on a campsite it will display their show page, which includes details of that campsite like activities and amenities.
 
 ### 4. Reservations (10/13/2023, 1 day) 
 * Users who are logged in can reserve a campsite for certain days  
@@ -25,8 +24,7 @@ CoolCamp is a HipCamp clone where users can explore and reserve different camp s
 * Users can leave reviews for campsites that they've previously reserved and attended
 * Users can recommend or not recommend a campsite in their review (displayed with a thumbs up or thumbs down)
 * Users can edit or remove previous reviews which they've left
-* Reviews for all sub-campsites will be displayed in the campsites show page
-* Reviews for a particular sub-campsite will be displayed in that sub-campsite show page
+* Reviews for a campsite will be displayed below the campsites show page
 
 ### 6. User profile (10/17/2023, 2 days)
 * User profile includes a dashboard with profile picture and bio 
