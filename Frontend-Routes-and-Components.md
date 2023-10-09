@@ -1,15 +1,13 @@
 * `/users/:userId`
   * `UserProfile`
-* `/campsites/:campsiteId/:sub_campsiteId/reviews`
+* `/campsites/:campsiteId/reviews`
   * `CreateReviewForm`
-* `/campsites/:campsiteId/:sub_campsiteId/reviewId`
+* `/campsites/:campsiteId/reviewId`
   * `EditReviewForm`
-* `/campsites/:campsiteId/:sub_campsiteId`
-  * `SubCampsiteShowPage`
+* `/campsites/:campsiteId/`
+  * `CampsiteShowPage`
   * `ReviewIndex`
   * `ReviewIndexItem`
-* `/campsites/:campsiteId`
-  * `CampsiteShowPage`
 * `/campsites`
   * `CampsiteIndex`
   * `CampsiteIndexItem`
